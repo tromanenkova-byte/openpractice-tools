@@ -1,5 +1,16 @@
 # Open Practice / Открытая практика
 
+## Попробовать онлайн · Live demos
+
+| Русский | English |
+| --- | --- |
+| [Открыть форму записи](https://tromanenkova-byte.github.io/openpractice-tools/booking/) | [Try the booking form](https://tromanenkova-byte.github.io/openpractice-tools/booking/?lang=en) |
+| [Открыть дневник практики](https://tromanenkova-byte.github.io/openpractice-tools/diary/) | [Try the practice diary](https://tromanenkova-byte.github.io/openpractice-tools/diary/?lang=en) |
+
+**Только вымышленные данные.** Форма готовит запрос без бронирования времени.
+
+**Use fictional data only.** The form prepares a request without reserving a time.
+
 Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian and English, v0.2.0-alpha. No subscription, account, commercial backend, analytics or AI processing of clinical information.
 
 ## На русском
