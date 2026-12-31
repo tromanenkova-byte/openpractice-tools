@@ -1,2 +1,37 @@
-# openpractice-tools
-Open-source, privacy-minded tools for psychologists and coaches: appointment request forms and a local encrypted practice diary prototype.
+# Open Practice / Открытая практика
+
+Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian-language prototype, v0.1.0. No subscription, account, commercial backend, analytics or AI processing of clinical information.
+
+## На русском
+
+**Открытая практика** — бесплатные инструменты для независимых психологов, коучей и обучающихся специалистов. Для работы не нужны подписки или учетная запись.
+
+- [Форма записи](booking/README.md): специалист задает услуги, стоимость, расписание и открытый контакт, скачивает персональную HTML-форму. Клиент самостоятельно отправляет запрос через почту или Telegram. Это не гарантированная бронь.
+- [Дневник практики](diary/README.md): карточка с кодом клиента, даты встреч и супервизий, запрос, рабочие гипотезы, интервенции, динамика, профессиональная рефлексия и агрегированный учет часов. **Пока экспериментальная версия: только вымышленные данные.** Файл зашифрован и не отправляется автоматически. До практического использования необходима независимая проверка безопасности и требований к обработке сведений.
+
+Скачайте соответствующий HTML, откройте локально в современном настольном браузере и следуйте инструкциям. Не размещайте реальные записи, скриншоты или пароли в Issues. План следующей версии включает локальный календарь, переносы, подтверждения и безопасные напоминания. Подробности в [ROADMAP.md](ROADMAP.md).
+
+## Two tools
+
+| Tool | Purpose | Current scope |
+|---|---|---|
+| [Open Practice Booking](booking/) | Create a personalized HTML appointment request form | Services, fees, preferred hours, date and time selection, mail or Telegram draft. Not a confirmed booking. |
+| [Practice Diary](diary/) | Explore a local private case log and supervision journal | **Experimental: fictional data only until browser, security and privacy review.** Local encrypted file, clinical notes held in memory while unlocked, aggregate practice totals. |
+
+Download `booking/OpenPractice_Booking.html` or `diary/Practice_Diary_Prototype.html` and open locally in a modern desktop browser. See each module's README for details. Never upload real client records, passphrases or screenshots of private notes to GitHub. All example settings and tests are fictional.
+
+## Development
+
+No runtime dependencies; Node.js and Python 3 for tests and builds.
+```sh
+cd booking
+node --test core.test.js
+python3 build.py
+cd ../diary
+node --test core.test.js
+python3 build.py
+```
+
+See [roadmap](ROADMAP.md), [contribution guidance](CONTRIBUTING.md) and [MIT license](LICENSE). We invite feedback from practitioners and developers to make these tools genuinely useful. The current version has core tests; it still needs browser/device testing and an independent security review of the diary.
+
+The project does not establish professional eligibility, produce signed certificates, provide medical advice, make diagnoses, or guarantee clinical confidentiality. A professional is responsible for evaluating the appropriate legal, ethical and security requirements in their practice.
