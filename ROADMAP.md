@@ -1,5 +1,11 @@
 # Roadmap
 
+## v0.2.0-alpha · RU / EN
+
+Language switching and bilingual browser checks. Next steps include accessibility and cross-browser QA before public calendar work.
+
+Две локали и браузерные тесты. Далее — доступность и проверка в других браузерах перед разработкой публичного календаря.
+
 ## v0.1.0 — initial prototype
 - Standalone appointment request generator with exportable HTML.
 - Local password-encrypted diary prototype, client-code cards, meetings and supervision journal; private professional reflection; aggregate hours without client records.

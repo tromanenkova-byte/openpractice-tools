@@ -24,3 +24,12 @@ https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 
 ## Before real practice
 Review local privacy requirements and consent, retention, access, backup/recovery, safe update mechanism, lock timeout, proper secure storage, and independent security assessment. Add version history, record correction/deletion policy, calendar and separate private identity vault only after design review. No automatic clinical interpretations, diagnoses or corporate disclosure.
+
+## Русский / English
+
+1. Откройте Practice_Diary_Prototype.html, выберите язык и дважды введите уникальную фразу от 16 символов. Используйте только вымышленные записи.
+2. Создайте дневник, добавьте клиента по коду, встречу и супервизию. Сохраните каждую форму.
+3. Скачайте зашифрованный дневник после изменений. Проверьте сохранённый файл, заблокируйте дневник и откройте копию с той же фразой. Фразу храните отдельно.
+4. Общий отчёт — открытый файл. Не отправляйте дневники, пароли и снимки записей в GitHub.
+
+Choose either language before or after unlocking. Both locales read the same encrypted format. Names and notes are never translated. Browser-native date controls may use the OS locale. Save forms and download an encrypted copy before leaving the page.

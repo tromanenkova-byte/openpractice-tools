@@ -1,26 +1,123 @@
 <!doctype html>
-<html lang="ru" data-mode="editor"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-M9intH4lm7c74iFdj/IDWnjzd/dbsryC7QjOyuIWvWk='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><title>Открытая запись</title><style>*{box-sizing:border-box}[hidden]{display:none!important}:root{color-scheme:light;--ink:#252c30;--muted:#555c60;--line:#d5cfc4;--gold:#a47a3e}body{margin:0;color:var(--ink);background:#f3f0e9;font:16px/1.6 system-ui,-apple-system,sans-serif}main{max-width:840px;margin:auto;padding:36px 18px}.eyebrow{font-size:12px;letter-spacing:.14em;color:#735426;font-weight:bold}h1{font:normal clamp(40px,7vw,62px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:8px 0}h1 span{color:var(--gold)}.intro{color:var(--muted);max-width:570px}h2{font:normal 30px/1.2 Georgia,serif;margin:12px 0}h3{margin:18px 0 6px;font-size:17px}.card{background:#fffdfa;border:1px solid var(--line);border-radius:16px;margin:18px 0;padding:24px;box-shadow:0 12px 34px #302b2010}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px}.tag{font-weight:600;color:#75582c;letter-spacing:.04em;font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:14px;min-width:0;margin-bottom:12px}input,textarea,select{width:100%;min-width:0;padding:10px 12px;border:1px solid #afa89c;border-radius:8px;background:white;color:var(--ink);font:inherit;font-weight:400}input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid #a87d40;outline-offset:2px}.muted,footer{font-size:13px;color:var(--muted)}button,.button{background:var(--ink);padding:11px 15px;border:1px solid var(--ink);border-radius:8px;color:white;font:600 14px/1.5 system-ui,sans-serif;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.secondary{background:transparent;color:var(--ink);border-color:#b8b1a6}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.service-detail,.callout{background:#ebe5db;padding:12px;border-radius:8px;margin:9px 0 15px}.service-detail{font-weight:600}.callout{font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#f6f1e8;padding:15px;border-radius:8px}#editor-msg,#client-msg,#draft-msg{color:#694323;font-size:14px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:540px){main{padding:22px 10px}.card{padding:16px}.grid{grid-template-columns:1fr}.actions>*{width:100%}}html[data-mode="client"] header .intro{display:none}html[data-mode="client"] header h1{font-size:40px}
+<html lang="ru" data-mode="editor"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FGccJzZu5xQa9X0bzfD2VxOeR6NFhbYOdG4ZTPpxrrA='; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><title>Открытая запись</title><style>*{box-sizing:border-box}[hidden]{display:none!important}:root{color-scheme:light;--ink:#252c30;--muted:#555c60;--line:#d5cfc4;--gold:#a47a3e}body{margin:0;color:var(--ink);background:#f3f0e9;font:16px/1.6 system-ui,-apple-system,sans-serif}main{max-width:840px;margin:auto;padding:36px 18px}.eyebrow{font-size:12px;letter-spacing:.14em;color:#735426;font-weight:bold}h1{font:normal clamp(40px,7vw,62px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:8px 0}h1 span{color:var(--gold)}.intro{color:var(--muted);max-width:570px}h2{font:normal 30px/1.2 Georgia,serif;margin:12px 0}h3{margin:18px 0 6px;font-size:17px}.card{background:#fffdfa;border:1px solid var(--line);border-radius:16px;margin:18px 0;padding:24px;box-shadow:0 12px 34px #302b2010}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px}.tag{font-weight:600;color:#75582c;letter-spacing:.04em;font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:14px;min-width:0;margin-bottom:12px}input,textarea,select{width:100%;min-width:0;padding:10px 12px;border:1px solid #afa89c;border-radius:8px;background:white;color:var(--ink);font:inherit;font-weight:400}input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid #a87d40;outline-offset:2px}.muted,footer{font-size:13px;color:var(--muted)}button,.button{background:var(--ink);padding:11px 15px;border:1px solid var(--ink);border-radius:8px;color:white;font:600 14px/1.5 system-ui,sans-serif;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.secondary{background:transparent;color:var(--ink);border-color:#b8b1a6}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.service-detail,.callout{background:#ebe5db;padding:12px;border-radius:8px;margin:9px 0 15px}.service-detail{font-weight:600}.callout{font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#f6f1e8;padding:15px;border-radius:8px}#editor-msg,#client-msg,#draft-msg{color:#694323;font-size:14px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:540px){main{padding:22px 10px}.card{padding:16px}.grid{grid-template-columns:1fr}.actions>*{width:100%}}html[data-mode="client"] header .intro{display:none}html[data-mode="client"] header h1{font-size:40px}
 </style></head>
-<body><main><header><p class="eyebrow">OPEN PRACTICE BOOKING · 0.1</p><h1>Открытая запись<span>.</span></h1><p class="intro">Бесплатная форма запроса на консультацию. Без аккаунта, сервера заявок и клинических данных.</p></header>
+<body><main><header><select style="width:auto;float:right" aria-label="Язык / Language" id="language"><option value="ru">Русский</option><option value="en">English</option></select><p class="eyebrow">OPEN PRACTICE BOOKING · 0.2</p><h1>Открытая запись<span>.</span></h1><p class="intro">Бесплатная форма запроса на консультацию. Без аккаунта, сервера заявок и клинических данных.</p></header>
 <section class="card" id="editor" hidden><div class="topline"><h2>Настройки специалиста</h2><span class="tag">Конструктор</span></div><form id="settings-form"><div class="grid"><label>Имя / название практики<input id="pro-name" required maxlength="100"></label><label>Часовой пояс (IANA)<input id="zone" required placeholder="Europe/Moscow"></label><label>Электронная почта<input id="email" type="email" placeholder="name@example.org"></label><label>Telegram username<input id="tg" placeholder="@username"></label><label>Валюта<select id="currency"><option>RUB</option><option>EUR</option><option>USD</option><option>KZT</option><option>BYN</option></select></label></div><h3>Услуги</h3><p class="muted">Одна строка на услугу: название | формат | минут | цена. 0 — бесплатно.</p><label><span class="sr">Список услуг</span><textarea required id="services" rows="4"></textarea></label><h3>Потенциальное время приема</h3><p class="muted">Время начала через запятую, например 10:00, 13:30. Пустое поле: нет приема в этот день.</p><div id="week" class="grid"></div><label>Примечание для клиента<textarea id="notice" maxlength="500" rows="3"></textarea></label><div class="actions"><button type="submit">Обновить предпросмотр</button><button type="button" class="secondary" id="export">Скачать готовую HTML-форму</button></div><p class="muted">Публичная форма будет содержать имя, контакты, услуги и расписание, но не конструктор. Перед размещением проверьте условия и контактные данные.</p><p id="editor-msg" role="status"></p></form></section>
 <section class="card booking" aria-labelledby="book-title"><span class="tag">Запрос на консультацию</span><h2 id="book-title"></h2><p id="booking-note"></p><form id="booking-form"><label>Формат встречи<select id="service" required></select></label><div id="service-detail" class="service-detail"></div><div class="grid"><label>Предпочтительная дата<select id="date" required></select></label><label>Время начала<select id="time" required></select></label></div><p id="timezone" class="muted"></p><p class="callout">Это запрос, а не подтвержденная бронь. Время предварительное: специалист подтвердит его в переписке.</p><button type="submit">Подготовить запрос</button></form><section id="draft" hidden><h3>Ваш запрос</h3><pre id="preview"></pre><p class="muted">Проверьте текст. Выберите канал, затем самостоятельно отправьте сообщение. Форма ничего не отправляет автоматически.</p><div class="actions"><a id="mail-link" class="button" hidden>Открыть почту</a><a id="tg-link" class="button secondary" target="_blank" rel="noopener noreferrer" hidden>Открыть Telegram</a><button type="button" class="secondary" id="copy">Скопировать текст</button></div><p id="draft-msg" role="status"></p></section><p id="client-msg" role="alert"></p></section>
 <footer>Форма не запрашивает имя клиента, телефон, диагноз или описание ситуации. Выбранные данные не сохраняются; при открытии мессенджера или почты запрос обрабатывается выбранным сервисом. Для срочной помощи используйте местные экстренные службы.</footer></main>
 <script id="settings" type="application/json">{"name":"Ваше имя","timezone":"Europe/Moscow","currency":"RUB","email":"","telegram":"","services":[{"name":"Индивидуальная консультация","minutes":50,"price":5000,"format":"Онлайн"},{"name":"Предварительное знакомство","minutes":20,"price":0,"format":"Онлайн"}],"schedule":{"1":["10:00","13:00"],"2":["11:00"],"4":["12:00","15:00"],"5":["10:00"]},"notice":"Время согласуется лично. Пожалуйста, не отправляйте медицинские сведения в заявке."}</script>
-<script>(function(root,factory){const v=factory();if(typeof module==='object'&&module.exports)module.exports=v;else root.Booking=v;})(globalThis,function(){
+<script>'use strict';
+const translations={
+  "Открытая запись": "Open Practice Booking",
+  "Бесплатная форма запроса на консультацию. Без аккаунта, сервера заявок и клинических данных.": "A free appointment request form. No account, booking server or clinical data.",
+  "Настройки специалиста": "Practitioner settings",
+  "Конструктор": "Form builder",
+  "Имя / название практики": "Name or practice name",
+  "Часовой пояс (IANA)": "Time zone (IANA)",
+  "Электронная почта": "Email",
+  "Валюта": "Currency",
+  "Услуги": "Services",
+  "Одна строка на услугу: название | формат | минут | цена. 0 — бесплатно.": "One service per line: name | format | minutes | price. Use 0 for free services.",
+  "Список услуг": "Service list",
+  "Потенциальное время приема": "Possible appointment times",
+  "Время начала через запятую, например 10:00, 13:30. Пустое поле: нет приема в этот день.": "Separate start times with commas, e.g. 10:00, 13:30. Leave blank for days off.",
+  "Примечание для клиента": "Note to the client",
+  "Обновить предпросмотр": "Update preview",
+  "Скачать готовую HTML-форму": "Download HTML form",
+  "Публичная форма будет содержать имя, контакты, услуги и расписание, но не конструктор. Перед размещением проверьте условия и контактные данные.": "The public form includes your name, contact details, services and schedule. The editor is hidden. Check the details before publishing.",
+  "Запрос на консультацию": "Request an appointment",
+  "Формат встречи": "Session type",
+  "Предпочтительная дата": "Preferred date",
+  "Время начала": "Start time",
+  "Это запрос, а не подтвержденная бронь. Время предварительное: специалист подтвердит его в переписке.": "This request does not reserve a time. The practitioner will confirm availability with you.",
+  "Подготовить запрос": "Prepare request",
+  "Ваш запрос": "Your request",
+  "Проверьте текст. Выберите канал, затем самостоятельно отправьте сообщение. Форма ничего не отправляет автоматически.": "Check the text, choose a channel and send the message yourself. Nothing is sent automatically.",
+  "Открыть почту": "Open email",
+  "Открыть Telegram": "Open Telegram",
+  "Скопировать текст": "Copy text",
+  "Форма не запрашивает имя клиента, телефон, диагноз или описание ситуации. Выбранные данные не сохраняются; при открытии мессенджера или почты запрос обрабатывается выбранным сервисом. Для срочной помощи используйте местные экстренные службы.": "The form does not ask for your name, phone number, diagnosis or personal history. Selections are not saved. Opening a mail or messaging app shares the draft with that service. In an emergency, contact local emergency services.",
+  "воскресенье": "Sunday",
+  "понедельник": "Monday",
+  "вторник": "Tuesday",
+  "среда": "Wednesday",
+  "четверг": "Thursday",
+  "пятница": "Friday",
+  "суббота": "Saturday",
+  "Ваше имя": "Your name",
+  "Индивидуальная консультация": "Individual consultation",
+  "Онлайн": "Online",
+  "Предварительное знакомство": "Introductory call",
+  "Время согласуется лично. Пожалуйста, не отправляйте медицинские сведения в заявке.": "Times are confirmed individually. Please do not include medical information in your request.",
+  "Укажите имя специалиста.": "Enter a practitioner name.",
+  "Неверный часовой пояс. Пример: Europe/Moscow.": "Invalid time zone. Example: Europe/London.",
+  "Проверьте часовой пояс и валюту.": "Check the time zone and currency.",
+  "Проверьте адрес электронной почты.": "Check the email address.",
+  "Введите username Telegram без ссылки.": "Enter a Telegram username without a link.",
+  "Укажите хотя бы один рабочий контакт.": "Provide at least one business contact.",
+  "Добавьте от 1 до 10 услуг.": "Add 1 to 10 services.",
+  "Проверьте названия, форматы, длительность и цены услуг.": "Check the service names, formats, durations and prices.",
+  "Время должно быть в формате ЧЧ:ММ.": "Use HH:MM for times.",
+  "Добавьте хотя бы одно время приема.": "Add at least one start time.",
+  "Комментарий не длиннее 500 символов.": "Limit the note to 500 characters.",
+  "Бесплатно": "Free",
+  "Выберите предлагаемые дату и время.": "Choose an available date and time.",
+  "Здравствуйте! Хотелось бы согласовать встречу.": "Hello, I would like to request an appointment.",
+  "Формат: ": "Session: ",
+  "Продолжительность: ": "Duration: ",
+  " мин.": " min.",
+  "Стоимость: ": "Price: ",
+  "Предпочтительно: ": "Preferred time: ",
+  " в ": " at ",
+  "Пожалуйста, подтвердите возможность записи.": "Please confirm whether this time is available.",
+  "Запрос на запись": "Appointment request",
+  " мин · ": " min · ",
+  "Время специалиста: ": "Practitioner time zone: ",
+  ". Выберите дату в течение ближайших 30 дней.": ". Choose a date within the next 30 days.",
+  "Каждая услуга: название | формат | минут | цена.": "Each service needs a name | format | minutes | price.",
+  "Предпросмотр обновлен.": "Preview updated.",
+  "Не удалось подготовить файл.": "Could not prepare the file.",
+  "Файл подготовлен. Откройте его и проверьте перед публикацией.": "File ready. Open it and check the contents before publishing.",
+  "Демонстрационный режим: контакт специалиста пока не задан.": "Demo mode. No practitioner contact has been set.",
+  "Текст скопирован.": "Text copied.",
+  "Текст выделен. Скопируйте его обычным способом.": "Text selected. Use your usual copy command."
+};
+const language=document.getElementById('language');
+let english=(new URLSearchParams(location.search).get('lang')||document.documentElement.lang)==='en';
+function tr(key){return english && Object.hasOwn(translations,key)?translations[key]:key}
+function localDate(value){
+ if(!value)return '—';
+ return new Intl.DateTimeFormat(english?'en-GB':'ru-RU',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'))
+}
+// Collect template strings once, before user content is inserted.
+const staticNodes=[];
+const walker=document.createTreeWalker(document,NodeFilter.SHOW_TEXT);
+while(walker.nextNode()){
+ const n=walker.currentNode;
+ if(Object.hasOwn(translations,n.data))staticNodes.push([n,n.data]);
+}
+function paintLanguage(){
+ document.documentElement.lang=english?'en':'ru';
+ language.value=document.documentElement.lang;
+ for(const [node,original] of staticNodes)node.data=tr(original);
+}
+
+(function(root,factory){const v=factory();if(typeof module==='object'&&module.exports)module.exports=v;else root.Booking=v;})(globalThis,function(){
 'use strict';
+const T=typeof tr==='function'?tr:s=>s;
 const days=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
 const demo={name:'Ваше имя',timezone:'Europe/Moscow',currency:'RUB',email:'',telegram:'',services:[{name:'Индивидуальная консультация',minutes:50,price:5000,format:'Онлайн'},{name:'Предварительное знакомство',minutes:20,price:0,format:'Онлайн'}],schedule:{1:['10:00','13:00'],2:['11:00'],4:['12:00','15:00'],5:['10:00']},notice:'Время согласуется лично. Пожалуйста, не отправляйте медицинские сведения в заявке.'};
 const defined=(s,len)=>typeof s==='string'&&s.trim().length>0&&s.length<=len&&!/[\x00-\x1f\x7f]/.test(s);
-function normalize(c,requireContact=false){if(!c||!defined(c.name,100))throw Error('Укажите имя специалиста.');try{new Intl.DateTimeFormat('ru',{timeZone:c.timezone}).format()}catch{throw Error('Неверный часовой пояс. Пример: Europe/Moscow.');}
-if(!defined(c.timezone,80)||!['RUB','EUR','USD','KZT','BYN'].includes(c.currency))throw Error('Проверьте часовой пояс и валюту.');
-const email=(c.email||'').trim(),telegram=(c.telegram||'').trim().replace(/^@/,'');if(email&&!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email))throw Error('Проверьте адрес электронной почты.');if(telegram&&!/^[A-Za-z][A-Za-z0-9_]{3,31}$/.test(telegram))throw Error('Введите username Telegram без ссылки.');if(requireContact&&!email&&!telegram)throw Error('Укажите хотя бы один рабочий контакт.');
-if(!Array.isArray(c.services)||!c.services.length||c.services.length>10)throw Error('Добавьте от 1 до 10 услуг.');const services=c.services.map(s=>{if(!defined(s.name,90)||!defined(s.format,60)||!Number.isInteger(s.minutes)||s.minutes<5||s.minutes>240||!Number.isInteger(s.price)||s.price<0||s.price>10000000)throw Error('Проверьте названия, форматы, длительность и цены услуг.');return {name:s.name.trim(),format:s.format.trim(),minutes:s.minutes,price:s.price};});
-const schedule={};for(let k=0;k<7;k++){const a=c.schedule?.[k]||[];if(!Array.isArray(a)||a.length>48||a.some(t=>!/^([01]\d|2[0-3]):[0-5]\d$/.test(t)))throw Error('Время должно быть в формате ЧЧ:ММ.');schedule[k]=[...new Set(a)].sort();}if(!Object.values(schedule).some(a=>a.length))throw Error('Добавьте хотя бы одно время приема.');if(typeof c.notice!=='string'||c.notice.length>500)throw Error('Комментарий не длиннее 500 символов.');return {name:c.name.trim(),timezone:c.timezone,currency:c.currency,email,telegram,services,schedule,notice:c.notice.trim()};}
+function normalize(c,requireContact=false){if(!c||!defined(c.name,100))throw Error(T('Укажите имя специалиста.'));try{new Intl.DateTimeFormat('ru',{timeZone:c.timezone}).format()}catch{throw Error(T('Неверный часовой пояс. Пример: Europe/Moscow.'));}
+if(!defined(c.timezone,80)||!['RUB','EUR','USD','KZT','BYN'].includes(c.currency))throw Error(T('Проверьте часовой пояс и валюту.'));
+const email=(c.email||'').trim(),telegram=(c.telegram||'').trim().replace(/^@/,'');if(email&&!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email))throw Error(T('Проверьте адрес электронной почты.'));if(telegram&&!/^[A-Za-z][A-Za-z0-9_]{3,31}$/.test(telegram))throw Error(T('Введите username Telegram без ссылки.'));if(requireContact&&!email&&!telegram)throw Error(T('Укажите хотя бы один рабочий контакт.'));
+if(!Array.isArray(c.services)||!c.services.length||c.services.length>10)throw Error(T('Добавьте от 1 до 10 услуг.'));const services=c.services.map(s=>{if(!defined(s.name,90)||!defined(s.format,60)||!Number.isInteger(s.minutes)||s.minutes<5||s.minutes>240||!Number.isInteger(s.price)||s.price<0||s.price>10000000)throw Error(T('Проверьте названия, форматы, длительность и цены услуг.'));return {name:s.name.trim(),format:s.format.trim(),minutes:s.minutes,price:s.price};});
+const schedule={};for(let k=0;k<7;k++){const a=c.schedule?.[k]||[];if(!Array.isArray(a)||a.length>48||a.some(t=>!/^([01]\d|2[0-3]):[0-5]\d$/.test(t)))throw Error(T('Время должно быть в формате ЧЧ:ММ.'));schedule[k]=[...new Set(a)].sort();}if(!Object.values(schedule).some(a=>a.length))throw Error(T('Добавьте хотя бы одно время приема.'));if(typeof c.notice!=='string'||c.notice.length>500)throw Error(T('Комментарий не длиннее 500 символов.'));return {name:c.name.trim(),timezone:c.timezone,currency:c.currency,email,telegram,services,schedule,notice:c.notice.trim()};}
 function today(zone,now=new Date()){const p=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const get=t=>p.find(x=>x.type===t).value;return get('year')+'-'+get('month')+'-'+get('day');}
 function dates(c,now=new Date()){const start=new Date(today(c.timezone,now)+'T00:00:00Z');const out=[];for(let i=1;i<=30;i++){const d=new Date(start);d.setUTCDate(d.getUTCDate()+i);const ts=c.schedule[d.getUTCDay()];if(ts?.length)out.push({date:d.toISOString().slice(0,10),day:d.getUTCDay(),times:ts});}return out;}
-function money(c,s){return s.price===0?'Бесплатно':new Intl.NumberFormat('ru-RU',{style:'currency',currency:c.currency,maximumFractionDigits:0}).format(s.price);}
-function request(c,idx,date,time,now=new Date()){const s=c.services[idx];if(!s||!dates(c,now).some(d=>d.date===date&&d.times.includes(time)))throw Error('Выберите предлагаемые дату и время.');return ['Здравствуйте! Хотелось бы согласовать встречу.','Формат: '+s.name+' ('+s.format+')','Продолжительность: '+s.minutes+' мин.','Стоимость: '+money(c,s),'Предпочтительно: '+date+' в '+time+' ('+c.timezone+').','Пожалуйста, подтвердите возможность записи.'].join('\n');}
-function links(c,body){return {mail:c.email?'mailto:'+c.email+'?subject='+encodeURIComponent('Запрос на запись')+'&body='+encodeURIComponent(body):'',telegram:c.telegram?'https://t.me/'+c.telegram+'?text='+encodeURIComponent(body):''};}
+function money(c,s){return s.price===0?T('Бесплатно'):new Intl.NumberFormat(typeof english!=='undefined'&&english?'en-GB':'ru-RU',{style:'currency',currency:c.currency,maximumFractionDigits:0}).format(s.price);}
+function request(c,idx,date,time,now=new Date()){const s=c.services[idx];if(!s||!dates(c,now).some(d=>d.date===date&&d.times.includes(time)))throw Error(T('Выберите предлагаемые дату и время.'));return [T('Здравствуйте! Хотелось бы согласовать встречу.'),T('Формат: ')+s.name+' ('+s.format+')',T('Продолжительность: ')+s.minutes+T(' мин.'),T('Стоимость: ')+money(c,s),T('Предпочтительно: ')+(typeof localDate==='function'?localDate(date):date)+T(' в ')+time+' ('+c.timezone+').',T('Пожалуйста, подтвердите возможность записи.')].join('\n');}
+function links(c,body){return {mail:c.email?'mailto:'+c.email+'?subject='+encodeURIComponent(T('Запрос на запись'))+'&body='+encodeURIComponent(body):'',telegram:c.telegram?'https://t.me/'+c.telegram+'?text='+encodeURIComponent(body):''};}
 function encodeConfig(c){return JSON.stringify(c).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');}
 return {demo,days,normalize,today,dates,money,request,links,encodeConfig};
 });
@@ -32,12 +129,32 @@ let cfg=B.normalize(JSON.parse($('settings').textContent)),body='';
 function el(t,v){const n=document.createElement(t);if(v!==undefined)n.textContent=v;return n;}
 function option(v,t){const o=el('option',t);o.value=v;return o}
 function chooseTimes(){const d=B.dates(cfg).find(d=>d.date===$('date').value);$('time').replaceChildren();for(const t of d?.times||[])$('time').append(option(t,t));$('draft').hidden=true;}
-function serviceInfo(){const s=cfg.services[Number($('service').value)];$('service-detail').textContent=s?s.format+' · '+s.minutes+' мин · '+B.money(cfg,s):'';$('draft').hidden=true;}
-function render(){ $('book-title').textContent=cfg.name;$('booking-note').textContent=cfg.notice;$('timezone').textContent='Время специалиста: '+cfg.timezone+'. Выберите дату в течение ближайших 30 дней.';$('service').replaceChildren();cfg.services.forEach((s,i)=>$('service').append(option(i,s.name)));$('date').replaceChildren();for(const d of B.dates(cfg))$('date').append(option(d.date,d.date+' · '+B.days[d.day]));chooseTimes();serviceInfo();$('client-msg').textContent='';}
-function fromEditor(requireContact){const services=$('services').value.split(/\r?\n/).filter(x=>x.trim()).map(line=>{const s=line.split('|').map(v=>v.trim());if(s.length!==4||!/^\d+$/.test(s[2])||!/^\d+$/.test(s[3]))throw Error('Каждая услуга: название | формат | минут | цена.');return {name:s[0],format:s[1],minutes:Number(s[2]),price:Number(s[3])};});const schedule={};for(let k=0;k<7;k++)schedule[k]=$('day-'+k).value.split(',').map(t=>t.trim()).filter(Boolean);return B.normalize({name:$('pro-name').value,timezone:$('zone').value,email:$('email').value,telegram:$('tg').value,currency:$('currency').value,services,schedule,notice:$('notice').value},requireContact)}
+function serviceInfo(){const s=cfg.services[Number($('service').value)];$('service-detail').textContent=s?s.format+' · '+s.minutes+tr(' мин · ')+B.money(cfg,s):'';$('draft').hidden=true;}
+function render(){ $('book-title').textContent=cfg.name;$('booking-note').textContent=cfg.notice;$('timezone').textContent=tr('Время специалиста: ')+cfg.timezone+tr('. Выберите дату в течение ближайших 30 дней.');$('service').replaceChildren();cfg.services.forEach((s,i)=>$('service').append(option(i,s.name)));$('date').replaceChildren();for(const d of B.dates(cfg))$('date').append(option(d.date,localDate(d.date)+' · '+tr(B.days[d.day])));chooseTimes();serviceInfo();$('client-msg').textContent='';}
+function fromEditor(requireContact){const services=$('services').value.split(/\r?\n/).filter(x=>x.trim()).map(line=>{const s=line.split('|').map(v=>v.trim());if(s.length!==4||!/^\d+$/.test(s[2])||!/^\d+$/.test(s[3]))throw Error(tr('Каждая услуга: название | формат | минут | цена.'));return {name:s[0],format:s[1],minutes:Number(s[2]),price:Number(s[3])};});const schedule={};for(let k=0;k<7;k++)schedule[k]=$('day-'+k).value.split(',').map(t=>t.trim()).filter(Boolean);return B.normalize({name:$('pro-name').value,timezone:$('zone').value,email:$('email').value,telegram:$('tg').value,currency:$('currency').value,services,schedule,notice:$('notice').value},requireContact)}
 function download(contents){const blob=new Blob([contents],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='booking.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
-if(editor){$('editor').hidden=false;for(const [k,id] of [['name','pro-name'],['timezone','zone'],['email','email'],['telegram','tg'],['currency','currency'],['notice','notice']])$(id).value=cfg[k];$('services').value=cfg.services.map(s=>[s.name,s.format,s.minutes,s.price].join(' | ')).join('\n');for(const k of [1,2,3,4,5,6,0]){const l=el('label',B.days[k]),input=el('input');input.id='day-'+k;input.value=(cfg.schedule[k]||[]).join(', ');l.append(input);$('week').append(l);}$('settings-form').onsubmit=e=>{e.preventDefault();try{cfg=fromEditor(false);render();$('editor-msg').textContent='Предпросмотр обновлен.';}catch(err){$('editor-msg').textContent=err.message;}};$('export').onclick=()=>{try{cfg=fromEditor(true);render();const close='</'+'script>';const marker='<script id="settings" type="application/json">';const start=initial.indexOf(marker);const end=initial.indexOf(close,start);if(start<0||end<0)throw Error('Не удалось подготовить файл.');let html=initial.slice(0,start+marker.length)+B.encodeConfig(cfg)+initial.slice(end);html=html.replace('data-mode="editor"','data-mode="client"');download(html);$('editor-msg').textContent='Файл подготовлен. Откройте его и проверьте перед публикацией.';}catch(err){$('editor-msg').textContent=err.message;}};}
-$('date').onchange=chooseTimes;$('time').onchange=()=>$('draft').hidden=true;$('service').onchange=serviceInfo;$('booking-form').onsubmit=e=>{e.preventDefault();try{body=B.request(cfg,Number($('service').value),$('date').value,$('time').value);$('preview').textContent=body;const links=B.links(cfg,body);for(const [id,url] of [['mail-link',links.mail],['tg-link',links.telegram]]){const a=$(id);a.hidden=!url;if(url)a.href=url;else a.removeAttribute('href');}$('draft').hidden=false;$('draft-msg').textContent=links.mail||links.telegram?'':'Демонстрационный режим: контакт специалиста пока не задан.';$('client-msg').textContent='';}catch(err){$('client-msg').textContent=err.message;}};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(body);$('draft-msg').textContent='Текст скопирован.';}catch{const sel=window.getSelection(),range=document.createRange();range.selectNodeContents($('preview'));sel.removeAllRanges();sel.addRange(range);$('draft-msg').textContent='Текст выделен. Скопируйте его обычным способом.';}};
-render();
+if(editor){$('editor').hidden=false;for(const [k,id] of [['name','pro-name'],['timezone','zone'],['email','email'],['telegram','tg'],['currency','currency'],['notice','notice']])$(id).value=cfg[k];$('services').value=cfg.services.map(s=>[s.name,s.format,s.minutes,s.price].join(' | ')).join('\n');for(const k of [1,2,3,4,5,6,0]){const l=el('label',B.days[k]),input=el('input');input.id='day-'+k;input.value=(cfg.schedule[k]||[]).join(', ');l.append(input);$('week').append(l);}$('settings-form').onsubmit=e=>{e.preventDefault();try{cfg=fromEditor(false);render();$('editor-msg').textContent=tr('Предпросмотр обновлен.');}catch(err){$('editor-msg').textContent=err.message;}};$('export').onclick=()=>{try{cfg=fromEditor(true);render();const close='</'+'script>';const marker='<script id="settings" type="application/json">';const start=initial.indexOf(marker);const end=initial.indexOf(close,start);if(start<0||end<0)throw Error(tr('Не удалось подготовить файл.'));let html=initial.slice(0,start+marker.length)+B.encodeConfig(cfg)+initial.slice(end);html=html.replace(/lang="(ru|en)"/,'lang="'+(english?'en':'ru')+'"').replace('data-mode="editor"','data-mode="client"');download(html);$('editor-msg').textContent=tr('Файл подготовлен. Откройте его и проверьте перед публикацией.');}catch(err){$('editor-msg').textContent=err.message;}};}
+$('date').onchange=chooseTimes;$('time').onchange=()=>$('draft').hidden=true;$('service').onchange=serviceInfo;$('booking-form').onsubmit=e=>{e.preventDefault();try{body=B.request(cfg,Number($('service').value),$('date').value,$('time').value);$('preview').textContent=body;const links=B.links(cfg,body);for(const [id,url] of [['mail-link',links.mail],['tg-link',links.telegram]]){const a=$(id);a.hidden=!url;if(url)a.href=url;else a.removeAttribute('href');}$('draft').hidden=false;$('draft-msg').textContent=links.mail||links.telegram?'':tr('Демонстрационный режим: контакт специалиста пока не задан.');$('client-msg').textContent='';}catch(err){$('client-msg').textContent=err.message;}};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(body);$('draft-msg').textContent=tr('Текст скопирован.');}catch{const sel=window.getSelection(),range=document.createRange();range.selectNodeContents($('preview'));sel.removeAllRanges();sel.addRange(range);$('draft-msg').textContent=tr('Текст выделен. Скопируйте его обычным способом.');}};
+function switchBooking(){
+ paintLanguage();
+ const raw=JSON.parse($('settings').textContent);
+ const demo=editor&&raw.name===B.demo.name;
+ if(demo){
+  const translate=v=>tr(v);
+  const original=B.demo;
+  const localized={...original,name:translate(original.name),notice:translate(original.notice),services:original.services.map(x=>({...x,name:translate(x.name),format:translate(x.format)}))};
+  const variants=[original,localized,{...original,name:translations[original.name],notice:translations[original.notice],services:original.services.map(x=>({...x,name:translations[x.name],format:translations[x.format]}))}];
+  for(const [key,id] of [['name','pro-name'],['notice','notice'],['services','services']]){
+   const format=v=>key==='services'?v.map(x=>[x.name,x.format,x.minutes,x.price].join(' | ')).join('\n'):v;
+   if(variants.some(v=>format(v[key])===$(id).value))$(id).value=format(localized[key]);
+   if(variants.some(v=>format(v[key])===format(cfg[key])))cfg[key]=localized[key];
+  }
+ }
+ if(editor)for(let k=0;k<7;k++)$('day-'+k).parentElement.firstChild.data=tr(B.days[k]);
+ $('editor-msg').textContent='';$('draft-msg').textContent='';
+ render();
+}
+language.onchange=()=>{english=language.value==='en';switchBooking()};
+switchBooking();
 </script>
 </body></html>

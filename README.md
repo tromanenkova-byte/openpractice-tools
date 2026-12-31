@@ -1,6 +1,6 @@
 # Open Practice / Открытая практика
 
-Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian-language prototype, v0.1.0. No subscription, account, commercial backend, analytics or AI processing of clinical information.
+Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian and English, v0.2.0-alpha. No subscription, account, commercial backend, analytics or AI processing of clinical information.
 
 ## На русском
 
@@ -35,3 +35,19 @@ python3 build.py
 See [roadmap](ROADMAP.md), [contribution guidance](CONTRIBUTING.md) and [MIT license](LICENSE). We invite feedback from practitioners and developers to make these tools genuinely useful. The current version has core tests; it still needs browser/device testing and an independent security review of the diary.
 
 The project does not establish professional eligibility, produce signed certificates, provide medical advice, make diagnoses, or guarantee clinical confidentiality. A professional is responsible for evaluating the appropriate legal, ethical and security requirements in their practice.
+
+## v0.2.0-alpha · Русский / English
+
+Выберите язык вверху страницы. Введённые сведения сохраняют исходный язык. Это два публичных HTML-инструмента. Отдельное приложение для macOS и его данные в сборку не входят. [Описание выпуска](RELEASE.md).
+
+Use the language menu at the top. Your own text retains its original language. These two public HTML tools are independent of the separate macOS application. [Release notes](RELEASE.md).
+
+## Проверка в браузере / Browser checks
+
+Из корня проекта в отдельном окружении Python после сборки обоих модулей. Run from the repository root in a Python virtual environment after building both modules.
+
+    python -m pip install playwright
+    python -m playwright install chromium --only-shell
+    python browser_test.py
+
+Playwright is a development dependency only. Для обычного запуска достаточно браузера.
