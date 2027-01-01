@@ -38,6 +38,19 @@ with TemporaryDirectory() as temp,sync_playwright() as pw:
         page.goto(client.as_uri())
         check()
         assert page.is_hidden('#editor')
+        page.select_option('#service',index=1)
+        # Pick a later date with multiple slots, independent of today's weekday.
+        for i in range(1,page.locator('#date option').count()):
+            page.select_option('#date',index=i)
+            if page.locator('#time option').count()>1:
+                break
+        page.select_option('#time',index=1)
+        fields=['#service','#date','#time']
+        chosen=[page.input_value(s) for s in fields]
+        page.select_option('#language','ru' if lang=='en' else 'en')
+        assert [page.input_value(s) for s in fields]==chosen
+        page.select_option('#language',lang)
+        assert [page.input_value(s) for s in fields]==chosen
         page.locator('#booking-form button').press('Enter')
         assert page.locator('#draft-title:focus-visible').count()==1
         page.keyboard.press('Shift+Tab')
