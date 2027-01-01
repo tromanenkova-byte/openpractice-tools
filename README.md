@@ -11,7 +11,7 @@
 
 **Use fictional data only.** The form prepares a request without reserving a time.
 
-Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian and English, v0.2.0-alpha. No subscription, account, commercial backend, analytics or AI processing of clinical information.
+Free, open-source, privacy-minded tools for independent psychologists, coaches and trainees. Russian and English, v0.2.1-alpha. No subscription, account, commercial backend, analytics or AI processing of clinical information.
 
 ## На русском
 
@@ -47,7 +47,11 @@ See [roadmap](ROADMAP.md), [contribution guidance](CONTRIBUTING.md) and [MIT lic
 
 The project does not establish professional eligibility, produce signed certificates, provide medical advice, make diagnoses, or guarantee clinical confidentiality. A professional is responsible for evaluating the appropriate legal, ethical and security requirements in their practice.
 
-## v0.2.0-alpha · Русский / English
+## v0.2.1-alpha · Русский / English
+
+Исправлена клавиатурная навигация: после подготовки запроса фокус переходит к его заголовку, чтобы посетитель мог проверить текст перед открытием почты или Telegram. Спасибо [@CalibratedGhosts](https://github.com/CalibratedGhosts) за первый внешний PR [#7](https://github.com/tromanenkova-byte/openpractice-tools/pull/7).
+
+Keyboard focus now moves to the prepared request heading before reaching delivery actions. Thanks to @CalibratedGhosts for the first external contribution. Known issues: switching languages can reset appointment choices; the Russian builder header can overflow at 320px. See [#2](https://github.com/tromanenkova-byte/openpractice-tools/issues/2).
 
 Выберите язык вверху страницы. Введённые сведения сохраняют исходный язык. Это два публичных HTML-инструмента. Отдельное приложение для macOS и его данные в сборку не входят. [Описание выпуска](RELEASE.md).
 

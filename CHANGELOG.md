@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.1-alpha — 2027-01-01
+
+- Booking: focus the prepared request heading on successful submission, before delivery actions; visible keyboard focus and scroll into view. Contribution [#7](https://github.com/tromanenkova-byte/openpractice-tools/pull/7) by @CalibratedGhosts.
+- Independent verification: seven core tests, full Chromium RU/EN browser suite, four targeted booking keyboard checks, deterministic builds and CSP script hashes. No diary code changes.
+- Known issues tracked in #2: language switching may reset choices; Russian builder header may overflow at 320px.
+
+После подготовки запроса фокус переходит к заголовку черновика. Независимые тесты пройдены; код дневника не менялся.
+
 ## v0.2.0-alpha
 
 RU/EN interfaces, locale-aware dates and prices, bilingual exports and Chromium smoke tests. Diary file format unchanged.

@@ -1,6 +1,8 @@
-# Open Practice Tools v0.2.0-alpha · Русский / English
+# Open Practice Tools v0.2.1-alpha · Русский / English
 
 ## Русский
+
+Исправление доступности формы записи: после успешной подготовки запроса фокус и прокрутка переходят к его заголовку до действий отправки. Первый внешний вклад от @CalibratedGhosts, PR #7. Все 7 основных тестов, браузерная проверка RU/EN и отдельные проверки клавиатуры прошли. Код дневника не изменялся. Известные ограничения: переключение языка может сбрасывать выбор приема, заголовок конструктора на ширине 320 px может выходить за экран; исправления будут рассмотрены отдельно (#2).
 
 В обоих автономных HTML-приложениях появился переключатель «Русский / English». Переведены формы, статусы, подсказки, сообщения об ошибках и тексты запросов. Даты и цены отображаются на выбранном языке. Введённые вручную тексты не переводятся.
 
@@ -10,6 +12,8 @@
 Дневник остаётся экспериментальным. Только вымышленные данные до независимой проверки. Публичная версия не содержит персональное приложение для macOS, локальные модели, учётные записи или материалы клиентов.
 
 ## English
+
+Booking accessibility patch: on successful preparation, focus moves to the draft heading before delivery actions. First external contribution by @CalibratedGhosts, PR #7. Seven core tests, RU/EN Chromium regression suite and targeted keyboard checks passed. Diary code unchanged. Known issues: language switching may reset choices; the builder header may overflow at 320px in Russian. Follow-up fixes tracked in #2.
 
 Both standalone HTML apps now include a Russian / English switch. Forms, statuses, guidance, validation messages and booking requests are localised. Dates and prices follow the selected locale. User-entered text stays in its original language.
 
