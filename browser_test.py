@@ -38,7 +38,13 @@ with TemporaryDirectory() as temp,sync_playwright() as pw:
         page.goto(client.as_uri())
         check()
         assert page.is_hidden('#editor')
-        page.click('#booking-form button')
+        page.locator('#booking-form button').press('Enter')
+        assert page.locator('#draft-title:focus-visible').count()==1
+        page.keyboard.press('Shift+Tab')
+        assert page.locator('#booking-form button:focus').count()==1
+        page.keyboard.press('Enter')
+        page.keyboard.press('Tab')
+        assert page.locator('#mail-link:focus').count()==1
         check()
         assert ('Hello' if lang=='en' else 'Здравствуйте') in page.inner_text('#preview')
         assert 'Europe/Moscow' in page.inner_text('#preview')
