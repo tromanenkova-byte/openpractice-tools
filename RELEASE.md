@@ -1,8 +1,8 @@
-# Open Practice Tools v0.2.1-alpha · Русский / English
+# Open Practice Tools v0.2.2-alpha · Русский / English
 
 ## Русский
 
-Исправление доступности формы записи: после успешной подготовки запроса фокус и прокрутка переходят к его заголовку до действий отправки. Первый внешний вклад от @CalibratedGhosts, PR #7. Все 7 основных тестов, браузерная проверка RU/EN и отдельные проверки клавиатуры прошли. Код дневника не изменялся. Известные ограничения: переключение языка может сбрасывать выбор приема, заголовок конструктора на ширине 320 px может выходить за экран; исправления будут рассмотрены отдельно (#2).
+Форма записи сохраняет выбранные услугу, дату и время при смене языка RU/EN. Если дата уже недоступна, дата и время очищаются; старый черновик скрывается. Заголовок конструктора переносится на узком экране. Вклад @CalibratedGhosts, PR #8. Все 7 основных тестов, браузерная проверка RU/EN, 12 переключений языка в конструкторе и двух экспортах, восстановление после истечения даты и проверка ширин 320–430 px прошли в Chromium. Клавиатурная навигация из PR #7 сохранена. Дневник не менялся.
 
 В обоих автономных HTML-приложениях появился переключатель «Русский / English». Переведены формы, статусы, подсказки, сообщения об ошибках и тексты запросов. Даты и цены отображаются на выбранном языке. Введённые вручную тексты не переводятся.
 
@@ -13,7 +13,7 @@
 
 ## English
 
-Booking accessibility patch: on successful preparation, focus moves to the draft heading before delivery actions. First external contribution by @CalibratedGhosts, PR #7. Seven core tests, RU/EN Chromium regression suite and targeted keyboard checks passed. Diary code unchanged. Known issues: language switching may reset choices; the builder header may overflow at 320px in Russian. Follow-up fixes tracked in #2.
+Booking retains the selected service, date and time when switching RU/EN. An unavailable date clears the date and time; the previous draft is hidden. The builder header wraps on narrow screens. Contribution by @CalibratedGhosts, PR #8. Seven core tests, the full Chromium RU/EN suite, twelve locale switches across builder and two exports, expired-date recovery, and 320–430px layout checks passed. Keyboard focus improvement from PR #7 is retained. Diary code unchanged.
 
 Both standalone HTML apps now include a Russian / English switch. Forms, statuses, guidance, validation messages and booking requests are localised. Dates and prices follow the selected locale. User-entered text stays in its original language.
 

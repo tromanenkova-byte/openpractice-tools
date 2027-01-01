@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.2-alpha — 2027-01-01
+
+- Booking: preserve service, date and time across RU/EN language changes; an unavailable date clears both date and time, and the old draft is hidden. Wrap the builder header on narrow screens. Contribution [#8](https://github.com/tromanenkova-byte/openpractice-tools/pull/8) by @CalibratedGhosts.
+- Independent verification: seven core tests, full Chromium RU/EN browser suite, twelve locale switches across builder and two exports, expired-date recovery in all three, widths 320/360/375/390/430, deterministic builds and CSP hash. No diary code changes.
+
+Смена языка сохраняет выбранную услугу, дату и время; недоступная дата требует нового выбора. Исправлен перенос заголовка на узких экранах. Дневник не менялся.
+
 ## v0.2.1-alpha — 2027-01-01
 
 - Booking: focus the prepared request heading on successful submission, before delivery actions; visible keyboard focus and scroll into view. Contribution [#7](https://github.com/tromanenkova-byte/openpractice-tools/pull/7) by @CalibratedGhosts.

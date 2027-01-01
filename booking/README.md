@@ -13,7 +13,7 @@ The client selects the format, date and time and reviews a ready-to-send request
 No client name, phone, clinical questions, free-form clinical history, persistent form storage or tracking. Neither the builder nor the client page transmits data without a user's explicit link choice. The selected delivery service may process the message and URL; use only contact channels you are comfortable with. The generated page contains the practitioner's public contact details and schedule. Review local privacy laws, consent and terms before public use, and never ask for clinical details in an appointment request. No guarantee of confidentiality in mail or a messenger. Not a tool for emergencies. Reports are not medical or professional advice.
 
 ## Build and tests
-Run `node --test core.test.js`, then `python3 build.py` (Node.js and Python 3, no npm dependencies). Generates a self-contained HTML file with a restrictive CSP. The project is an early prototype (v0.2.1-alpha), provided under the MIT license. See LICENSE. The core tests cover date/time validation, draft generation, links and safe configuration embedding. Browser and device compatibility need wider testing.
+Run `node --test core.test.js`, then `python3 build.py` (Node.js and Python 3, no npm dependencies). Generates a self-contained HTML file with a restrictive CSP. The project is an early prototype (v0.2.2-alpha), provided under the MIT license. See LICENSE. The core tests cover date/time validation, draft generation, links and safe configuration embedding. Browser and device compatibility need wider testing.
 
 ## Roadmap (actual development, not claimed features)
 - Usability testing with practitioners and clients, accessibility/mobile review.
@@ -29,4 +29,4 @@ Run `node --test core.test.js`, then `python3 build.py` (Node.js and Python 3, n
 3. Обновите предпросмотр и скачайте booking.html. Проверьте его отдельно. При выборе почты или Telegram текст переходит соответствующему сервису. Отправку выполняет посетитель.
 4. Время требует подтверждения. У формы нет доступа к календарю.
 
-The exported HTML starts in the selected language and keeps the switch. Enter custom service names and notes in the intended audience’s language. Browser-native date pickers and validation can follow OS settings.
+The exported HTML starts in the selected language and keeps the switch. Changing language preserves the selected service, date and time when still available; otherwise the unavailable date and time require a new selection. Enter custom service names and notes in the intended audience’s language. Browser-native date pickers and validation can follow OS settings.
