@@ -16,6 +16,11 @@ $('date').onchange=chooseTimes;$('time').onchange=()=>$('draft').hidden=true;$('
  $('draft').scrollIntoView({block:'nearest'});
 }catch(err){$('client-msg').textContent=err.message;}};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(body);$('draft-msg').textContent=tr('Текст скопирован.');}catch{const sel=window.getSelection(),range=document.createRange();range.selectNodeContents($('preview'));sel.removeAllRanges();sel.addRange(range);$('draft-msg').textContent=tr('Текст выделен. Скопируйте его обычным способом.');}};
 function switchBooking(){
+ // On first load the selects are empty. Later, keep IDs and ISO values
+ // while replacing translated option labels and clearing the old draft.
+ const previous=$('service').options.length
+  ? {service:$('service').value,date:$('date').value,time:$('time').value}
+  : null;
  paintLanguage();
  const raw=JSON.parse($('settings').textContent);
  const demo=editor&&raw.name===B.demo.name;
@@ -33,6 +38,14 @@ function switchBooking(){
  if(editor)for(let k=0;k<7;k++)$('day-'+k).parentElement.firstChild.data=tr(B.days[k]);
  $('editor-msg').textContent='';$('draft-msg').textContent='';
  render();
+ if(previous){
+  $('service').value=previous.service;
+  serviceInfo();
+  // Assigning a date that has expired deliberately leaves no selection.
+  $('date').value=previous.date;
+  chooseTimes();
+  $('time').value=previous.time;
+ }
 }
 language.onchange=()=>{english=language.value==='en';switchBooking()};
 switchBooking();
