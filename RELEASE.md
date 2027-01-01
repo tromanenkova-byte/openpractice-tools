@@ -1,23 +1,25 @@
-# Open Practice Tools v0.2.2-alpha · Русский / English
+# Open Practice Tools v0.3.0-alpha · Русский / English
 
 ## Русский
 
-Форма записи сохраняет выбранные услугу, дату и время при смене языка RU/EN. Если дата уже недоступна, дата и время очищаются; старый черновик скрывается. Заголовок конструктора переносится на узком экране. Вклад @CalibratedGhosts, PR #8. Все 7 основных тестов, браузерная проверка RU/EN, 12 переключений языка в конструкторе и двух экспортах, восстановление после истечения даты и проверка ширин 320–430 px прошли в Chromium. Клавиатурная навигация из PR #7 сохранена. Дневник не менялся.
+В публичном дневнике появился финансовый учет: начисления и оплаты по встречам, задолженность, просрочки, переплата, отдельные валюты, остатки пакетов. Суммы задаются вручную; отчет по датам встреч не является банковской выпиской или налоговым учетом. Автоматических платежей, счетов и начислений за отмены нет.
 
-В обоих автономных HTML-приложениях появился переключатель «Русский / English». Переведены формы, статусы, подсказки, сообщения об ошибках и тексты запросов. Даты и цены отображаются на выбранном языке. Введённые вручную тексты не переводятся.
+Сейф v2 читает прежние файлы v1 без потери записей и без подстановки неизвестных сумм. Старые версии не открывают v2. Скачивайте новую копию, храните исходный v1 отдельно. Шифрование сохраняет PBKDF2-SHA256 и AES-256-GCM.
 
-- **OpenPractice_Booking.html** — настройте услуги и время, укажите публичный контакт и скачайте форму для посетителей. Посетитель сам отправляет запрос. Бронирование требует подтверждения.
-- **Practice_Diary_Prototype.html** — создайте тестовый дневник, добавьте вымышленные записи и скачайте зашифрованную копию. Сохраняйте вручную. Парольную фразу восстановить нельзя.
+Форма записи из v0.2.2-alpha не менялась: исправления @CalibratedGhosts (#7 и #8) сохранены побайтно.
 
-Дневник остаётся экспериментальным. Только вымышленные данные до независимой проверки. Публичная версия не содержит персональное приложение для macOS, локальные модели, учётные записи или материалы клиентов.
+Проверено: 11/11 основных тестов, RU/EN браузерные тесты, сценарии финансов и пакетов, ширины 320/375/430/900 px, реальная миграция сейфа из v0.2.2 в v2 и повторное открытие.
 
 ## English
 
-Booking retains the selected service, date and time when switching RU/EN. An unavailable date clears the date and time; the previous draft is hidden. The builder header wraps on narrow screens. Contribution by @CalibratedGhosts, PR #8. Seven core tests, the full Chromium RU/EN suite, twelve locale switches across builder and two exports, expired-date recovery, and 320–430px layout checks passed. Keyboard focus improvement from PR #7 is retained. Diary code unchanged.
+The public diary now includes manually entered billed amounts and receipts, due dates, outstanding/overdue balances, overpayments, separate currencies and package balances. Reports use session dates (not cash receipt dates). No payment processing, invoicing, automated cancellation charges, tax accounting or workload estimates.
 
-Both standalone HTML apps now include a Russian / English switch. Forms, statuses, guidance, validation messages and booking requests are localised. Dates and prices follow the selected locale. User-entered text stays in its original language.
+The v2 vault reads older v1 files without discarding existing records or inventing monetary amounts. Older versions reject v2; download a new copy and keep the original v1 backup separately. PBKDF2-SHA256 and AES-256-GCM are unchanged.
 
-- **OpenPractice_Booking.html** — configure services, hours and a public contact. Download the client form. Visitors send their own requests. Appointments require confirmation.
-- **Practice_Diary_Prototype.html** — create a fictional test diary and manually download an encrypted copy after edits. Lost passphrases cannot be recovered.
+The v0.2.2-alpha booking module is byte-identical; contributions #7 and #8 by @CalibratedGhosts remain intact.
 
-The diary remains experimental. Use fictional data only pending independent review. This public release excludes the separate macOS app, local models, accounts and client records.
+Verification: 11/11 core tests, RU/EN Chromium checks, finance/package scenarios, four viewport widths (320–900px), actual v0.2.2 vault migration and v2 restore.
+
+## Scope / Ограничения
+
+Experimental alpha; fictional data only pending independent security and privacy review. Separate macOS application, local models and private records are not included. Booking requests do not reserve appointments.
