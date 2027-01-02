@@ -73,3 +73,15 @@ Use the language menu at the top. Your own text retains its original language. T
     python finance_browser_test.py
 
 Playwright is a development dependency only. Для обычного запуска достаточно браузера.
+
+## Quick-start walkthrough (fictional data only)
+
+This five-minute walkthrough uses invented details. Do not enter real client information, real contact details, or a real diary password while trying the demos.
+
+1. Open the [booking demo](https://tromanenkova-byte.github.io/openpractice-tools/booking/?lang=en). In the practitioner settings, enter a fictional practitioner name, add a fictional service with an invented fee, choose fictional available times, and add a public contact channel that you control for testing only.
+2. Use the preview to check how the form will look to a client. Download the generated HTML form and open the downloaded file locally in a modern desktop browser.
+3. As a fictional client, select the invented service and one of the fictional times, then prepare the appointment request. The form creates a request for you to send through the chosen contact channel; it does not reserve the time or send anything by itself.
+4. Open the [practice diary demo](https://tromanenkova-byte.github.io/openpractice-tools/diary/?lang=en). Create a fictional client code (for example, `DEMO-001`), add an invented session date, and record a fictional charge and payment to see the balance update.
+5. Export or save the fictional diary only if you want to test the file flow, using a throwaway password that you do not use anywhere else. Delete the fictional files when you are finished.
+
+If a step does not match the current interface, please open an issue with the tool name, language, browser, and the step number — without screenshots containing real personal data.
